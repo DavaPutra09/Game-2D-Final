@@ -1,0 +1,754 @@
+fileFormatVersion: 2
+guid: c834fc089b27f914da2cc4cc9bafc49c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -546134021924956243
+    second: 05_TRex_Victorious_6Frames_Frame_04_0
+  - first:
+      213: 2155198741161688190
+    second: 05_TRex_Victorious_6Frames_Frame_04_1
+  - first:
+      213: 302825242948622971
+    second: 05_TRex_Victorious_6Frames_Frame_04_2
+  - first:
+      213: 4606049674937394082
+    second: 05_TRex_Victorious_6Frames_Frame_04_3
+  - first:
+      213: 4278167287051124756
+    second: 05_TRex_Victorious_6Frames_Frame_04_4
+  - first:
+      213: -8726030736188301370
+    second: 05_TRex_Victorious_6Frames_Frame_04_5
+  - first:
+      213: 8884378533103492257
+    second: 05_TRex_Victorious_6Frames_Frame_04_6
+  - first:
+      213: -5996973986100638948
+    second: 05_TRex_Victorious_6Frames_Frame_04_7
+  - first:
+      213: -7183006945151305376
+    second: 05_TRex_Victorious_6Frames_Frame_04_8
+  - first:
+      213: -5791127080388221396
+    second: 05_TRex_Victorious_6Frames_Frame_04_9
+  - first:
+      213: -3172189028857436652
+    second: 05_TRex_Victorious_6Frames_Frame_04_10
+  - first:
+      213: -5130445741379447458
+    second: 05_TRex_Victorious_6Frames_Frame_04_11
+  - first:
+      213: 3522633249771295719
+    second: 05_TRex_Victorious_6Frames_Frame_04_12
+  - first:
+      213: 6183668621461980468
+    second: 05_TRex_Victorious_6Frames_Frame_04_13
+  - first:
+      213: 1677841300591813202
+    second: 05_TRex_Victorious_6Frames_Frame_04_14
+  - first:
+      213: -5933270985131225602
+    second: 05_TRex_Victorious_6Frames_Frame_04_15
+  - first:
+      213: 5269127897944791516
+    second: 05_TRex_Victorious_6Frames_Frame_04_16
+  - first:
+      213: -6067983305989216279
+    second: 05_TRex_Victorious_6Frames_Frame_04_17
+  - first:
+      213: -4600800907361045897
+    second: 05_TRex_Victorious_6Frames_Frame_04_18
+  - first:
+      213: 6947822427125581975
+    second: 05_TRex_Victorious_6Frames_Frame_04_19
+  - first:
+      213: 8877338126772052216
+    second: 05_TRex_Victorious_6Frames_Frame_04_20
+  - first:
+      213: 5339209955173327298
+    second: 05_TRex_Victorious_6Frames_Frame_04_21
+  - first:
+      213: -3890381090451462433
+    second: 05_TRex_Victorious_6Frames_Frame_04_22
+  - first:
+      213: -7168061026635638892
+    second: 05_TRex_Victorious_6Frames_Frame_04_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 9
+  spritePivot: {x: 0.55, y: 0.072265625}
+  spritePixelsToUnits: 85
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 05_TRex_Victorious_6Frames_Frame_04_0
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 439
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da75867200ebb68f0800000000000000
+      internalID: -546134021924956243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_TRex_Victorious_6Frames_Frame_04_1
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 451
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7cbf4b16ddc8ed10800000000000000
+      internalID: 2155198741161688190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_TRex_Victorious_6Frames_Frame_04_2
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 436
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7a59fa34f9d33400800000000000000
+      internalID: 302825242948622971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_TRex_Victorious_6Frames_Frame_04_3
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 449
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a3627486c9fbef30800000000000000
+      internalID: 4606049674937394082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_TRex_Victorious_6Frames_Frame_04_4
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 446
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 410016a1b7a1f5b30800000000000000
+      internalID: 4278167287051124756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_TRex_Victorious_6Frames_Frame_04_5
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 427
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cf1b562749e6e680800000000000000
+      internalID: -8726030736188301370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_TRex_Victorious_6Frames_Frame_04_6
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 444
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ac5db35437ab4b70800000000000000
+      internalID: 8884378533103492257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_TRex_Victorious_6Frames_Frame_04_7
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 429
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1b8637dee776cca0800000000000000
+      internalID: -5996973986100638948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_TRex_Victorious_6Frames_Frame_04_8
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 435
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 069b7179d35d05c90800000000000000
+      internalID: -7183006945151305376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_TRex_Victorious_6Frames_Frame_04_9
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 423
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c26a0546a98c1afa0800000000000000
+      internalID: -5791127080388221396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_TRex_Victorious_6Frames_Frame_04_10
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 428
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 416af8e92ee1af3d0800000000000000
+      internalID: -3172189028857436652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_TRex_Victorious_6Frames_Frame_04_11
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 428
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5599adc7cefcc8b0800000000000000
+      internalID: -5130445741379447458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_TRex_Victorious_6Frames_Frame_04_12
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 431
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e31996e648e2e030800000000000000
+      internalID: 3522633249771295719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_TRex_Victorious_6Frames_Frame_04_13
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 36
+        width: 272
+        height: 389
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43588f649ddc0d550800000000000000
+      internalID: 6183668621461980468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_TRex_Victorious_6Frames_Frame_04_14
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 420
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2522147f5c3e84710800000000000000
+      internalID: 1677841300591813202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_TRex_Victorious_6Frames_Frame_04_15
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 398
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efd0f1f8979c8ada0800000000000000
+      internalID: -5933270985131225602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_TRex_Victorious_6Frames_Frame_04_16
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 396
+        width: 27
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd99919f7e3bf1940800000000000000
+      internalID: 5269127897944791516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_TRex_Victorious_6Frames_Frame_04_17
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 387
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e7238f25513acba0800000000000000
+      internalID: -6067983305989216279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_TRex_Victorious_6Frames_Frame_04_18
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 341
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 772337a63fba620c0800000000000000
+      internalID: -4600800907361045897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_TRex_Victorious_6Frames_Frame_04_19
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 309
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7980053bfaf9b6060800000000000000
+      internalID: 6947822427125581975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_TRex_Victorious_6Frames_Frame_04_20
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 213
+        width: 10
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f0a74dfdf3a23b70800000000000000
+      internalID: 8877338126772052216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_TRex_Victorious_6Frames_Frame_04_21
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 131
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c1e5577a2fa81a40800000000000000
+      internalID: 5339209955173327298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_TRex_Victorious_6Frames_Frame_04_22
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 140
+        width: 23
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd66eb6a207920ac0800000000000000
+      internalID: -3890381090451462433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_TRex_Victorious_6Frames_Frame_04_23
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 153
+        width: 10
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4979f0b697ee58c90800000000000000
+      internalID: -7168061026635638892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      05_TRex_Victorious_6Frames_Frame_04_0: -546134021924956243
+      05_TRex_Victorious_6Frames_Frame_04_1: 2155198741161688190
+      05_TRex_Victorious_6Frames_Frame_04_10: -3172189028857436652
+      05_TRex_Victorious_6Frames_Frame_04_11: -5130445741379447458
+      05_TRex_Victorious_6Frames_Frame_04_12: 3522633249771295719
+      05_TRex_Victorious_6Frames_Frame_04_13: 6183668621461980468
+      05_TRex_Victorious_6Frames_Frame_04_14: 1677841300591813202
+      05_TRex_Victorious_6Frames_Frame_04_15: -5933270985131225602
+      05_TRex_Victorious_6Frames_Frame_04_16: 5269127897944791516
+      05_TRex_Victorious_6Frames_Frame_04_17: -6067983305989216279
+      05_TRex_Victorious_6Frames_Frame_04_18: -4600800907361045897
+      05_TRex_Victorious_6Frames_Frame_04_19: 6947822427125581975
+      05_TRex_Victorious_6Frames_Frame_04_2: 302825242948622971
+      05_TRex_Victorious_6Frames_Frame_04_20: 8877338126772052216
+      05_TRex_Victorious_6Frames_Frame_04_21: 5339209955173327298
+      05_TRex_Victorious_6Frames_Frame_04_22: -3890381090451462433
+      05_TRex_Victorious_6Frames_Frame_04_23: -7168061026635638892
+      05_TRex_Victorious_6Frames_Frame_04_3: 4606049674937394082
+      05_TRex_Victorious_6Frames_Frame_04_4: 4278167287051124756
+      05_TRex_Victorious_6Frames_Frame_04_5: -8726030736188301370
+      05_TRex_Victorious_6Frames_Frame_04_6: 8884378533103492257
+      05_TRex_Victorious_6Frames_Frame_04_7: -5996973986100638948
+      05_TRex_Victorious_6Frames_Frame_04_8: -7183006945151305376
+      05_TRex_Victorious_6Frames_Frame_04_9: -5791127080388221396
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
